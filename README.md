@@ -1,6 +1,6 @@
 # Ejercicios de Node.js con Async/Await
 
-Este repositorio contiene tres ejercicios prácticos en Node.js que demuestran el uso de promesas y async/await.
+Este repositorio contiene cuatro ejercicios prácticos en Node.js que demuestran el uso de promesas y async/await.
 
 ## Ejercicio 1: Espera una promesa con async/await
 
@@ -31,6 +31,16 @@ Este ejercicio demuestra cómo manejar errores en operaciones asíncronas usando
 - **Ejecución**: `runExercise3()` intenta esperar la promesa y captura el error en un bloque `catch`, imprimiendo el mensaje de error.
 
 Para ejecutar: `node exercise3.js`
+
+## Ejercicio 4: Procesar múltiples tareas asíncronas en secuencia
+
+Este ejercicio muestra cómo procesar una lista de tareas asíncronas una por una usando un bucle `for...of` con `await`.
+
+- **Archivo**: `exercise4.js`
+- **Función principal**: `getUserProfile(id)` simula obtener el perfil de un usuario por ID, esperando 1 segundo.
+- **Ejecución**: `runExercise4()` itera sobre una lista de IDs de usuario, esperando cada perfil antes de continuar con el siguiente, y los imprime en la consola.
+
+Para ejecutar: `node exercise4.js`
 
 ## Requisitos
 
